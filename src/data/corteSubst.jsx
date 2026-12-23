@@ -454,6 +454,43 @@ const corteSubst_AP = [
     corteEfetivo: 0,
     substituidos: 0,
   },
+  // JANEIRO 27
+  {
+    ano: 2027,
+    mes: 1,
+    loja: '503-AP03BARR',
+    bandeira: 'AP',
+    pedidos: 0,
+    corteEfetivo: 0,
+    substituidos: 0,
+  },
+  {
+    ano: 2027,
+    mes: 1,
+    loja: '520-AP01CEAS',
+    bandeira: 'AP',
+    pedidos: 0,
+    corteEfetivo: 0,
+    substituidos: 0,
+  },
+  {
+    ano: 2027,
+    mes: 1,
+    loja: '523-AP08ANEL',
+    bandeira: 'AP',
+    pedidos: 0,
+    corteEfetivo: 0,
+    substituidos: 0,
+  },
+  {
+    ano: 2027,
+    mes: 1,
+    loja: '604-AP-VESP',
+    bandeira: 'AP',
+    pedidos: 0,
+    corteEfetivo: 0,
+    substituidos: 0,
+  },
 ];
 
 export default corteSubst_AP;
