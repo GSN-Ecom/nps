@@ -27,15 +27,15 @@ const corteSubst_AP = [
     corteEfetivo: 104,
     substituidos: 96,
   },
-  {
-    ano: 2026,
-    mes: 1,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 367,
-    corteEfetivo: 206,
-    substituidos: 50,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 1,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 367,
+  //   corteEfetivo: 206,
+  //   substituidos: 50,
+  // },
 
   // FEVEREIRO
   {
@@ -65,15 +65,15 @@ const corteSubst_AP = [
     corteEfetivo: 259,
     substituidos: 158,
   },
-  {
-    ano: 2026,
-    mes: 2,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 128,
-    corteEfetivo: 30,
-    substituidos: 17,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 2,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 128,
+  //   corteEfetivo: 30,
+  //   substituidos: 17,
+  // },
 
   // MARÇO
   {
@@ -103,15 +103,15 @@ const corteSubst_AP = [
     corteEfetivo: 134,
     substituidos: 101,
   },
-  {
-    ano: 2026,
-    mes: 3,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 411,
-    corteEfetivo: 207,
-    substituidos: 151,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 3,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 411,
+  //   corteEfetivo: 207,
+  //   substituidos: 151,
+  // },
 
   // ABRIL
   {
@@ -141,15 +141,15 @@ const corteSubst_AP = [
     corteEfetivo: 298,
     substituidos: 178,
   },
-  {
-    ano: 2026,
-    mes: 4,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 486,
-    corteEfetivo: 246,
-    substituidos: 81,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 4,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 486,
+  //   corteEfetivo: 246,
+  //   substituidos: 81,
+  // },
 
   // MAIO
   {
@@ -179,15 +179,15 @@ const corteSubst_AP = [
     corteEfetivo: 153,
     substituidos: 80,
   },
-  {
-    ano: 2026,
-    mes: 5,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 255,
-    corteEfetivo: 138,
-    substituidos: 69,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 5,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 255,
+  //   corteEfetivo: 138,
+  //   substituidos: 69,
+  // },
 
   // JUNHO
   {
@@ -217,15 +217,15 @@ const corteSubst_AP = [
     corteEfetivo: 345,
     substituidos: 136,
   },
-  {
-    ano: 2026,
-    mes: 6,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 377,
-    corteEfetivo: 197,
-    substituidos: 53,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 6,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 377,
+  //   corteEfetivo: 197,
+  //   substituidos: 53,
+  // },
 
   // JULHO
   {
@@ -255,15 +255,15 @@ const corteSubst_AP = [
     corteEfetivo: 325,
     substituidos: 132,
   },
-  {
-    ano: 2026,
-    mes: 7,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 69,
-    corteEfetivo: 26,
-    substituidos: 9,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 7,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 69,
+  //   corteEfetivo: 26,
+  //   substituidos: 9,
+  // },
 
   // AGOSTO
   {
@@ -293,15 +293,15 @@ const corteSubst_AP = [
     corteEfetivo: 277,
     substituidos: 93,
   },
-  {
-    ano: 2026,
-    mes: 8,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 43,
-    corteEfetivo: 7,
-    substituidos: 6,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 8,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 43,
+  //   corteEfetivo: 7,
+  //   substituidos: 6,
+  // },
 
   // SETEMBRO
   {
@@ -331,15 +331,15 @@ const corteSubst_AP = [
     corteEfetivo: 285,
     substituidos: 122,
   },
-  {
-    ano: 2026,
-    mes: 9,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 48,
-    corteEfetivo: 3,
-    substituidos: 3,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 9,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 48,
+  //   corteEfetivo: 3,
+  //   substituidos: 3,
+  // },
 
   // OUTUBRO
   {
@@ -369,15 +369,15 @@ const corteSubst_AP = [
     corteEfetivo: 239,
     substituidos: 93,
   },
-  {
-    ano: 2026,
-    mes: 10,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 52,
-    corteEfetivo: 7,
-    substituidos: 4,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 10,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 52,
+  //   corteEfetivo: 7,
+  //   substituidos: 4,
+  // },
 
   // NOVEMBRO
   {
@@ -407,15 +407,15 @@ const corteSubst_AP = [
     corteEfetivo: 256,
     substituidos: 88,
   },
-  {
-    ano: 2026,
-    mes: 11,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 58,
-    corteEfetivo: 7,
-    substituidos: 5,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 11,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 58,
+  //   corteEfetivo: 7,
+  //   substituidos: 5,
+  // },
   // DEZEMBRO
   {
     ano: 2026,
@@ -444,15 +444,15 @@ const corteSubst_AP = [
     corteEfetivo: 205,
     substituidos: 60,
   },
-  {
-    ano: 2026,
-    mes: 12,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 0,
-    corteEfetivo: 0,
-    substituidos: 0,
-  },
+  // {
+  //   ano: 2026,
+  //   mes: 12,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 0,
+  //   corteEfetivo: 0,
+  //   substituidos: 0,
+  // },
   // JANEIRO 27
   {
     ano: 2027,
@@ -481,15 +481,15 @@ const corteSubst_AP = [
     corteEfetivo: 0,
     substituidos: 0,
   },
-  {
-    ano: 2027,
-    mes: 1,
-    loja: '604-AP-VESP',
-    bandeira: 'AP',
-    pedidos: 0,
-    corteEfetivo: 0,
-    substituidos: 0,
-  },
+  // {
+  //   ano: 2027,
+  //   mes: 1,
+  //   loja: '604-AP-VESP',
+  //   bandeira: 'AP',
+  //   pedidos: 0,
+  //   corteEfetivo: 0,
+  //   substituidos: 0,
+  // },
 ];
 
 export default corteSubst_AP;
